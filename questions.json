@@ -1,0 +1,183 @@
+{
+  "heading": "G8Euler’s formula for 3D shapes",
+  "topics": [
+    {
+      "heading": "Euler’s formula for 3D shapes",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["A cube has 6 faces and 8 vertices. According to Euler’s formula, how many edges does it have?"],
+    "options": [
+      { "text": "10" },
+      { "text": "12" },
+      { "text": "14" },
+      { "text": "8" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["A triangular prism has 5 faces and 9 edges. How many vertices does it have?"],
+    "options": [
+      { "text": "5" },
+      { "text": "7" },
+      { "text": "6" },
+      { "text": "8" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["A triangular pyramid (tetrahedron) has how many faces, vertices, and edges respectively?"],
+    "options": [
+      { "text": "4, 4, 6" },
+      { "text": "3, 4, 5" },
+      { "text": "5, 5, 8" },
+      { "text": "6, 8, 12" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/2.png"
+  },
+  {
+    "questionNo": 4,
+    "question": ["A polyhedron has 20 vertices and 30 edges. How many faces does it have?"],
+    "options": [
+      { "text": "10" },
+      { "text": "18" },
+      { "text": "15" },
+      { "text": "12" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 5,
+    "question": ["In a polyhedron, if F=12, E=30, then find V."],
+    "options": [
+      { "text": "18" },
+      { "text": "20" },
+      { "text": "22" },
+      { "text": "24" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": ["Which solid has 6 faces, 12 edges, and 8 vertices?"],
+    "options": [
+      { "text": "Cube" },
+      { "text": "Triangular Prism" },
+      { "text": "Square Pyramid" },
+      { "text": "Tetrahedron" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": ["Which of the following is not a correct set of (F, V, E) for a polyhedron?"],
+    "options": [
+      { "text": "(6, 8, 12)" },
+      { "text": "(4, 4, 6)" },
+      { "text": "(5, 5, 10)" },
+      { "text": "(8, 6, 12)" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": ["A triangular pyramid (tetrahedron) has how many edges?"],
+    "options": [
+      { "text": "4" },
+      { "text": "5" },
+      { "text": "8" },
+      { "text": "6" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/2.png"
+  },
+  {
+    "questionNo": 9,
+    "question": ["A hexagonal prism has how many faces?"],
+    "options": [
+      { "text": "6" },
+      { "text": "7" },
+      { "text": "8" },
+      { "text": "9" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/3.png"
+  },
+  {
+    "questionNo": 10,
+    "question": ["How many edges does a cylinder have?"],
+    "options": [
+      { "text": "2" },
+      { "text": "1" },
+      { "text": "0" },
+      { "text": "3" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": ["How many edges does a cube have?"],
+    "options": [
+      { "text": "8" },
+      { "text": "10" },
+      { "text": "14" },
+      { "text": "12" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": ["How many faces does a square pyramid have?"],
+    "options": [
+      { "text": "4" },
+      { "text": "5" },
+      { "text": "6" },
+      { "text": "8" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/4.png"
+  },
+  {
+    "questionNo": 13,
+    "question": ["A triangular pyramid has how many vertices?"],
+    "options": [
+      { "text": "3" },
+      { "text": "4" },
+      { "text": "5" },
+      { "text": "6" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/5.png"
+  },
+  {
+    "questionNo": 14,
+    "question": ["A triangular prism has how many edges?"],
+    "options": [
+      { "text": "9" },
+      { "text": "8" },
+      { "text": "10" },
+      { "text": "12" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/6.png"
+  },
+  {
+    "questionNo": 15,
+    "question": ["A hexagonal prism has how many vertices?"],
+    "options": [
+      { "text": "10" },
+      { "text": "14" },
+      { "text": "12" },
+      { "text": "18" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/7.png"
+  }
+]
+
+    }
+  ]
+}
